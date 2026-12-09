@@ -1,2 +1,0 @@
-# PROXVIBE-
-Site de vote 
