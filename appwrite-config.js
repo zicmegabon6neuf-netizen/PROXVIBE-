@@ -4,9 +4,9 @@ window.PROXVIBE_CONFIG = {
   endpoint: "https://fra.cloud.appwrite.io/v1",
   // Label Appwrite requis pour accéder à l'espace administrateur (Auth > utilisateur > Labels).
   adminLabel: "admin",
-  adminUserId: "6b0a7b2400337746fc7a",
+  adminUserId: "6b24943f001034e239b5",
   projectId: "6b0a25f1003ce08324f1",
-  databaseId: "6b0a25cf800fc7ee97ee",
+  databaseId: "6b0a2ecf0012fce47e5a",
   bucketId: "gvs_media",
   tables: {
     artistes: "6b196755000acd60b8b4",
